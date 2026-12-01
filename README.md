@@ -85,26 +85,24 @@ The first run only saves a baseline; comparison starts with the second run.
 
 ## Folder structure
 
-```
-<project folder>/
-├── webpages_monitor.py                  the script
-├── requirements.txt                     required Python packages
-├── Menu for webpages-monitor-py.bat     selection menu for manual runs
-├── install_task.ps1                     register or remove the hourly task
-├── webpages.example.json                template for webpages.json
-├── settings.example.json                template for settings.json
-├── secrets.example.json                 template for secrets.json
-├── README_deutsch_german.md, README.md
-├── DOCUMENTATION_deutsch_german.md, DOCUMENTATION.md
-├── LICENSE
-│
-│   Created by the user or written by the script (not in Git):
-├── CHANGELOG_deutsch_german.md          change log in German (local only)
-├── webpages.json, settings.json, secrets.json
-├── state.json                           state of the schedule
-├── REPORT-of-every-run-last-3-days.txt, REPORT-daily-summary.txt
-└── monitored-webpages/<shortname>/      captures of the last 48 hours, subfolder archive/
-```
+| Folders and files                                                | Description                                               |
+| ---------------------------------------------------------------- | --------------------------------------------------------- |
+| -- webpages_monitor.py                                           | the script                                                |
+| -- requirements.txt                                              | required Python packages                                  |
+| -- Menu for webpages-monitor-py.bat                              | selection menu for manual runs                            |
+| -- install_task.ps1                                              | register or remove the hourly task                        |
+| -- webpages.example.json                                         | template for webpages.json                                |
+| -- settings.example.json                                         | template for settings.json                                |
+| -- secrets.example.json                                          | template for secrets.json                                 |
+| -- README_deutsch_german.md, README.md                           | short overview (German, English)                          |
+| -- DOCUMENTATION_deutsch_german.md, DOCUMENTATION.md             | complete documentation (German, English)                  |
+| -- LICENSE                                                       | license                                                   |
+| -- CHANGELOG_deutsch_german.md                                   | change log in German (local only, not in Git)             |
+| -- webpages.json, settings.json, secrets.json                    | own settings, created by the user (not in Git)            |
+| -- state.json                                                    | state of the schedule, written by the script (not in Git) |
+| -- REPORT-of-every-run-last-3-days.txt, REPORT-daily-summary.txt | reports, written by the script (not in Git)               |
+| -- **monitored-webpages/**                                       | captures, written by the script (not in Git)              |
+| -- -- **<shortname>/**                                           | captures of the last 48 hours, subfolder archive/         |
 
 <br>
 
@@ -279,3 +277,10 @@ Use at your own risk (see also the [license](LICENSE)). This applies in particul
 **Author:**
 
 Pepe HB9EVT, https://github.com/pepe-hb9evt with support from the AI Claude by Anthropic (see chapter [Vibe coding declaration](#vibe-coding-declaration))
+
+<br>
+
+## Is this tool worth a coffee to you?
+
+If you like this software and use it regularly, the author would be happy about a contribution to his coffee fund and a short message:<br>
+https://buymeacoffee.com/pepe.hb9evt

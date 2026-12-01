@@ -85,26 +85,24 @@ Der erste Lauf speichert nur einen Ausgangsstand; verglichen wird ab dem zweiten
 
 ## Ordnerstruktur
 
-```
-<Projektordner>/
-├── webpages_monitor.py                  das Skript
-├── requirements.txt                     benötigte Python-Pakete
-├── Menu for webpages-monitor-py.bat     Auswahlmenü für manuelle Läufe
-├── install_task.ps1                     stündliche Aufgabe registrieren bzw. löschen
-├── webpages.example.json                Vorlage für webpages.json
-├── settings.example.json                Vorlage für settings.json
-├── secrets.example.json                 Vorlage für secrets.json
-├── README_deutsch_german.md, README.md
-├── DOCUMENTATION_deutsch_german.md, DOCUMENTATION.md
-├── LICENSE
-│
-│   Vom Benutzer angelegt bzw. vom Skript geschrieben (nicht in Git):
-├── CHANGELOG_deutsch_german.md          Änderungsprotokoll (nur lokal)
-├── webpages.json, settings.json, secrets.json
-├── state.json                           Zustand des Zeitplans
-├── REPORT-of-every-run-last-3-days.txt, REPORT-daily-summary.txt
-└── monitored-webpages/<shortname>/      Erfassungen der letzten 48 Stunden, Unterordner archive/
-```
+| Ordner und Dateien                                               | Erläuterung                                                  |
+| ---------------------------------------------------------------- | ------------------------------------------------------------ |
+| -- webpages_monitor.py                                           | das Skript                                                   |
+| -- requirements.txt                                              | benötigte Python-Pakete                                      |
+| -- Menu for webpages-monitor-py.bat                              | Auswahlmenü für manuelle Läufe                               |
+| -- install_task.ps1                                              | stündliche Aufgabe registrieren bzw. löschen                 |
+| -- webpages.example.json                                         | Vorlage für webpages.json                                    |
+| -- settings.example.json                                         | Vorlage für settings.json                                    |
+| -- secrets.example.json                                          | Vorlage für secrets.json                                     |
+| -- README_deutsch_german.md, README.md                           | Kurzübersicht (deutsch, englisch)                            |
+| -- DOCUMENTATION_deutsch_german.md, DOCUMENTATION.md             | vollständige Dokumentation (deutsch, englisch)               |
+| -- LICENSE                                                       | Lizenz                                                       |
+| -- CHANGELOG_deutsch_german.md                                   | Änderungsprotokoll (nur lokal, nicht in Git)                 |
+| -- webpages.json, settings.json, secrets.json                    | eigene Einstellungen, vom Benutzer angelegt (nicht in Git)   |
+| -- state.json                                                    | Zustand des Zeitplans, vom Skript geschrieben (nicht in Git) |
+| -- REPORT-of-every-run-last-3-days.txt, REPORT-daily-summary.txt | Berichte, vom Skript geschrieben (nicht in Git)              |
+| -- **monitored-webpages/**                                       | Erfassungen, vom Skript geschrieben (nicht in Git)           |
+| -- -- **<shortname>/**                                           | Erfassungen der letzten 48 Stunden, Unterordner archive/     |
 
 <br>
 
@@ -279,3 +277,10 @@ Die Nutzung erfolgt auf eigenes Risiko (siehe auch die [Lizenz](LICENSE)). Das g
 **Autor:**
 
 Pepe HB9EVT, https://github.com/pepe-hb9evt mit Unterstützung durch die KI Claude von Anthropic (vgl. Kapitel [Vibe-Coding-Deklaration](#vibe-coding-deklaration))
+
+<br>
+
+## Ist dir dieses Tool einen Kaffee wert?
+
+Wenn dir diese Software gefällt und du sie wiederkehrend verwendest, würde sich der Autor über einen Batzen in seine Kaffeekasse sowie eine kurze Nachricht freuen:<br>
+https://buymeacoffee.com/pepe.hb9evt
